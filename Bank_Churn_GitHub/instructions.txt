@@ -1,0 +1,44 @@
+BANK CUSTOMER CHURN PREDICTION
+Quick guide for the instructor and project team
+
+TRY THE PROTOTYPE
+1. Open the GitHub Pages link shared by the team. If you only have the
+   repository link, look under Deployments for github-pages and open the
+   deployed site. If unavailable, use the offline steps below.
+2. Leave the sample values unchanged and click Predict churn.
+3. Expect "Retention predicted" and 0.308 / 1.000 for Logistic Regression
+   | SMOTE. The table compares all six models for the same customer.
+4. Try a different age, country or number of products. Click Predict churn
+   again. Select a primary model to change the highlighted result.
+
+A score of 0.50 or higher flags possible churn. Lower scores predict
+retention. The decision uses the unrounded score. A score of 0.308 is
+not a verified 30.8% chance of leaving. Use fictional examples only.
+The browser computes predictions locally. No Python setup is required.
+
+OFFLINE OPTION
+On the repository page choose Code > Download ZIP. Extract all files.
+Double-click index.html in the extracted folder and open it in a browser
+with JavaScript enabled. GitHub's file preview only displays source code.
+
+FOR THE TEAM - PUBLISH ONCE
+1. Create an empty GitHub repository, for example bank-churn-demo.
+   Use Public for free GitHub Pages only if your team may publish the
+   files and trained models. Otherwise keep it private and grant your
+   instructor access for the offline option.
+2. Extract the submission ZIP. Open the folder containing index.html.
+   Use "uploading an existing file" or Add file > Upload files.
+   Drag the contents, including the churn_results folder, into GitHub.
+   Commit to main. Confirm index.html appears beside README.md at the
+   top level. Do not upload just the ZIP or its enclosing folder.
+3. In the repository go to Settings > Pages. Under Build and deployment
+   choose Deploy from a branch, main and /(root). Click Save.
+4. Wait for deployment to finish. Use Visit site in Settings > Pages.
+   Test the link in a private browser window and check the default score.
+5. Submit both the repository URL and the live site URL. The site usually
+   looks like https://USERNAME.github.io/bank-churn-demo/ if you chose
+   that name. Copy the actual link from GitHub. Your laptop can be off.
+
+If the site returns 404, check that the deployment finished, that the
+published branch matches your upload, and that index.html is at its root.
+See README.md for the optional Python application and training steps.

@@ -1,0 +1,4 @@
+Model,Baseline_only_correct,SMOTE_only_correct,Chi_square,P_value
+Logistic Regression,392,208,55.815,7.962170865371485e-14
+Decision Tree,213,172,4.1558441558441555,0.041491087387731544
+Random Forest,76,45,7.43801652892562,0.006386023282707049
